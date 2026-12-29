@@ -1,6 +1,6 @@
 {
   "name": "nodejs",
-  "version": "8.8.8",
+  "version": "1.0.0",
   "description": "This is a Node.js image service project",
   "main": "index.js",
   "author": "ssd",
@@ -9,7 +9,7 @@
   "private": false,
   "scripts": {
     "start": "node index.js",
-     "leapcell": "node leapcell.js"
+    "leapcell": "node leapcell.js"
   },
   "dependencies": {
     "axios": "^1.7.7",
@@ -19,7 +19,8 @@
     "socksv5": "^0.0.6",
     "winston": "^3.9.0",
     "winston-daily-rotate-file": "^4.7.1",
-    "cache-manager": "^4.0.0"
+    "cache-manager": "^4.0.0",
+    "cache-manager-fs-hash": "^1.0.0"
   },
   "engines": {
     "node": ">=18"
